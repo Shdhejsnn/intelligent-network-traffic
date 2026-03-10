@@ -19,7 +19,6 @@ app = Flask(__name__, template_folder="templates", static_folder="static")
 def index():
     return render_template("index.html")
 
-
 @app.route("/api/status")
 def status():
     return jsonify(get_status())
